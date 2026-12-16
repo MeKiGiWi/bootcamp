@@ -23,6 +23,8 @@
 pip install -r requirements.txt
 ```
 
+Скачайте [веса модели из Google Drive](https://drive.google.com/file/d/14ayAZcq6sQ-5roksrNUilYJsz83hWkmr/view?usp=sharing) и сохраните файл как `R6_base.pt` в корне проекта рядом с `README.md`.
+
 Для получения предсказаний выполните:
 
 ```bash
