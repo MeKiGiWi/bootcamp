@@ -1,0 +1,12 @@
+# Install CUDA-enabled PyTorch separately before these dependencies.
+gliner==0.2.21
+transformers==4.51.3
+huggingface-hub==0.36.2
+sentencepiece==0.2.1
+protobuf==6.33.6
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+tqdm==4.67.1
+jupyterlab>=4.2,<5
+ipykernel>=6.29,<8

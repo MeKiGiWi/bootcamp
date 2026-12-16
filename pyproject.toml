@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avito-bootcamp"
+version = "0.1.0"
+description = "Avito Data Science Bootcamp 2026 research snapshot"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "gliner==0.2.21",
+    "transformers==4.51.3",
+    "huggingface-hub==0.36.2",
+    "sentencepiece==0.2.1",
+    "protobuf==6.33.6",
+    "numpy==2.2.6",
+    "pandas==2.2.3",
+    "scikit-learn==1.6.1",
+    "tqdm==4.67.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

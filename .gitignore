@@ -1,0 +1,27 @@
+# Local data and generated artifacts
+data/*
+!data/.gitkeep
+artifacts/
+cache/
+*.cache
+*.pth
+*.safetensors
+*.onnx
+*.zip
+*.pt
+answer.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Notebook and editor noise
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
