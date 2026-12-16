@@ -22,7 +22,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--artifacts",
         type=Path,
         default=PROJECT_ROOT,
-        help="Directory with R6_base.pt and model artifacts (default: project root)",
+        help="Directory with the four checkpoint files (default: project root)",
     )
     parser.add_argument(
         "--output",

@@ -9,6 +9,10 @@ cache/
 *.onnx
 *.zip
 *.pt
+*.bin
+/gliner_config.json
+/R6_base_thresholds.json
+/answer_R6_base.csv
 answer.csv
 
 # Python
